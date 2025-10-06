@@ -1,0 +1,5 @@
+C:\Users\grach\source\repos\BodyMassIndex\BodyMassIndex\bin\Release\BodyMassIndex.dll
+C:\Users\grach\source\repos\BodyMassIndex\BodyMassIndex\bin\Release\BodyMassIndex.pdb
+C:\Users\grach\source\repos\BodyMassIndex\BodyMassIndex\obj\Release\BodyMassIndex.csproj.CoreCompileInputs.cache
+C:\Users\grach\source\repos\BodyMassIndex\BodyMassIndex\obj\Release\BodyMassIndex.dll
+C:\Users\grach\source\repos\BodyMassIndex\BodyMassIndex\obj\Release\BodyMassIndex.pdb

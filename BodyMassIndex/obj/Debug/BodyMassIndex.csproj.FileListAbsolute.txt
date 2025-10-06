@@ -1,0 +1,6 @@
+C:\Users\grach\source\repos\BodyMassIndex\BodyMassIndex\bin\Debug\BodyMassIndex.dll
+C:\Users\grach\source\repos\BodyMassIndex\BodyMassIndex\bin\Debug\BodyMassIndex.pdb
+C:\Users\grach\source\repos\BodyMassIndex\BodyMassIndex\obj\Debug\BodyMassIndex.csproj.AssemblyReference.cache
+C:\Users\grach\source\repos\BodyMassIndex\BodyMassIndex\obj\Debug\BodyMassIndex.csproj.CoreCompileInputs.cache
+C:\Users\grach\source\repos\BodyMassIndex\BodyMassIndex\obj\Debug\BodyMassIndex.dll
+C:\Users\grach\source\repos\BodyMassIndex\BodyMassIndex\obj\Debug\BodyMassIndex.pdb

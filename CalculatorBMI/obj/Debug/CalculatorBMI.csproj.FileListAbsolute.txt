@@ -1,0 +1,13 @@
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\bin\Debug\CalculatorBMI.exe.config
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\bin\Debug\CalculatorBMI.exe
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\bin\Debug\CalculatorBMI.pdb
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\bin\Debug\BodyMassIndex.dll
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\bin\Debug\BodyMassIndex.pdb
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\obj\Debug\CalculatorBMI.csproj.AssemblyReference.cache
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\obj\Debug\CalculatorBMI.Form1.resources
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\obj\Debug\CalculatorBMI.Properties.Resources.resources
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\obj\Debug\CalculatorBMI.csproj.GenerateResource.cache
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\obj\Debug\CalculatorBMI.csproj.CoreCompileInputs.cache
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\obj\Debug\CalculatorBMI.csproj.CopyComplete
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\obj\Debug\CalculatorBMI.exe
+C:\Users\grach\source\repos\BodyMassIndex\CalculatorBMI\obj\Debug\CalculatorBMI.pdb
